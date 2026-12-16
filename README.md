@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Sumaya.
 
-<!--
-**sumayakamal/sumayakamal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BBA student majoring in Business Analytics at United International University, Dhaka, Bangladesh.
 
-Here are some ideas to get you started:
+I love storytelling, which is a big part of what draws me to analytics: every dataset has a story, and I enjoy finding it and telling it in a way that helps people make better decisions. I'm a natural observer and learn a lot by noticing patterns and details.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm also patient and hardworking. When something isn't working, I stay with the problem and put in the time until I solve it.
+
+### 🛠️ Skills
+Python · R · SQL · Tableau
+
+### 🌱 Currently
+- Building my data analytics portfolio
+- Exploring business research
+
+### 📫 Connect
+- LinkedIn: www.linkedin.com/in/sumayakamal1610
